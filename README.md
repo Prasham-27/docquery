@@ -1,6 +1,6 @@
 # docquery
 
-*A polished RAG-powered Q&A app for asking natural-language questions about PDFs and text documents.*
+*A RAG-powered Q&A app for asking natural-language questions about PDFs and text documents.*
 
 ## Demo
 
@@ -107,4 +107,4 @@ pytest tests/ -v
 - `RecursiveCharacterTextSplitter` balances semantic continuity and retrieval precision through overlapping chunks.
 - `gpt-4o-mini` is used for generation because it offers strong answer quality with fast latency and portfolio-friendly operating cost.
 
-Built by [Your Name] · Part of an AI engineering portfolio
+Built by Prasham Sheth
