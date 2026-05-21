@@ -106,5 +106,3 @@ pytest tests/ -v
 - FAISS keeps the MVP self-contained and easy to evaluate locally, avoiding the setup overhead of a hosted vector database.
 - `RecursiveCharacterTextSplitter` balances semantic continuity and retrieval precision through overlapping chunks.
 - `gpt-4o-mini` is used for generation because it offers strong answer quality with fast latency and portfolio-friendly operating cost.
-
-Built by Prasham Sheth
